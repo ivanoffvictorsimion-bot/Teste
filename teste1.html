@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Teste</title>
+    </head>
+    <body>
+        <section>
+            <h1>Rock Paper Scissors</h1>
+            <button id="rock" onclick="
+            let num = Math.random();
+            let move = '';
+            if (num < 1/3){
+                move = 'rock';
+            } else if (num >= 1/3 && num < 2/3){
+                move = 'paper';
+            } else if (num >= 2/3 && num < 1){
+                move = 'scissors';
+            };
+            let result = '';
+        if (move == 'rock'){
+            result = 'Empate';
+        } else if (move == 'paper'){
+            result = 'Perdeu';
+        } else if (move == 'scissors'){
+            result = 'Ganhou';}
+            alert('Voce escolheu rock, o computador escolheu ' + move + '. ' + result);
+            ">Rock</button>
+            <button id="paper" onclick="
+            let num1 = Math.random();
+            let move1 = '';
+            if (num1 <= 1/3){
+                move1 = 'rock';
+            } else if (num1 > 1/3 && num1 < 2/3){
+                move1 = 'paper';
+            } else if (num1 >= 2/3 && num1 < 1){
+                move1 = 'scissors';
+            };
+            let result1 = '';
+        if (move1 == 'rock'){
+            result1 = 'Ganhou';
+        } else if (move1 == 'paper'){
+            result1 = 'Empate';
+        } else if (move1 == 'scissors'){
+            result1 = 'Perdeu';}
+            alert('Voce escolheu paper, o computador escolheu ' + move1 + '. ' + result1);
+            ">Paper</button>
+            <button id="scissors" onclick="
+            let num2 = Math.random();
+            let move2 = '';
+            if (num2 >= 1/3){
+                move2 = 'rock';
+            } else if (num2 >= 1/3 && num2 < 2/3){
+                move2 = 'paper';
+            } else if (num2 >= 2/3 && num2 < 1){
+                move2 = 'scissors';
+            };
+            let result2 = '';
+        if (move2 == 'rock'){
+            result2 = 'Perdeu';
+        } else if (move2 == 'paper'){
+            result2 = 'Ganhou';
+        } else if (move2 == 'scissors'){
+            result2 = 'Empate';}
+            alert('Voce escolheu scissors, o computador escolheu ' + move2 + '. ' + result2);
+            ">Scissors</button>
+        </section>
+
+        <script>
+        </script>
+    </body>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <title>Teste</title>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <section>
+        </section>
+        <script>
+            let ronaldo = 0;
+            ronaldo++;
+            let arroz = 3;
+            let prod = {
+                nome: 'Coca-cola',
+                preco: arroz,
+                quantidade: ronaldo
+            };
+            console.log(prod);
+            console.log(prod.nome);
+            console.log(prod.preco);
+            console.log(prod.quantidade);
+
+            prod.preco = 12.00;
+            console.log(prod.preco);
+
+            let total = prod.preco * prod.quantidade;
+            console.log(total);
+
+            prod.caralho = true;
+            console.log(prod)
+
+                delete prod.caralho;
+                console.log(prod);
+
+        </script>
+    </body>
+</html>

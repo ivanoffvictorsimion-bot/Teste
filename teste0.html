@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Jokenpo Game</title>
+        <link rel="stylesheet" href="jokenpo.css">
+    </head>
+    <body>
+        <section class="container">
+            <input type="text" id="idade" class="idade" placeholder="Idade aqui"></input>
+        </section>
+        <script>
+            let idade = document.getElementById('idade');
+                idade.addEventListener('keypress', function(ana){
+                    if(ana.key =='Enter'){
+                        if(idade.value >= 18){
+                            alert('vc e di maio');
+                        } else if(idade.value == ''){
+                            alert('vc n digitou nada');
+                        } else if(isNaN(idade.value)){
+                            alert('vc n digitou um numero');
+                        }
+                        else {
+                            alert('vc e di menor');
+                        } 
+                    }
+                })
+        </script>
+        <script src="jonkenpo.js"></script>
+        <python src="jokenpo.py"></python>
+    </body>
+</html>

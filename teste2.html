@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste</title>
+</head>
+<body>
+    <section>
+        <h1>Rock Paper Scissors</h1>
+
+        <button id="rock" onclick="
+            pmove('rock');
+        ">Rock</button>
+
+        <button id="paper" onclick="
+            pmove('paper');
+        ">Paper</button>
+
+        <button id="scissors" onclick="
+            pmove('scissors');
+        ">Scissors</button>
+    </section>
+
+    <script>
+    function computermove() {
+            let num = Math.random();
+            let move = '';
+
+            if (num < 1/3) {
+                move = 'rock';
+            } else if (num >= 1/3 && num < 2/3) {
+                move = 'paper';
+            } else {
+                move = 'scissors';
+            }
+            return move;
+        }
+
+    function pmove(playerChoice) {
+            let move = computermove();
+            let result = '';
+
+            if (playerChoice === 'rock') {
+                if (move === 'rock') {
+                    result = 'Empate';
+                } else if (move === 'paper') {
+                    result = 'Perdeu';
+                } else if (move === 'scissors') {
+                    result = 'Ganhou';
+                }
+                alert('Voce escolheu ' + playerChoice + ', o computador escolheu ' + move + '. ' + result);
+            } else if (playerChoice === 'paper') {
+                if (move === 'rock') {
+                    result = 'Ganhou';
+                } else if (move === 'paper') {
+                    result = 'Empate';
+                } else if (move === 'scissors') {
+                    result = 'Perdeu';
+                }
+                alert('Voce escolheu ' + playerChoice + ', o computador escolheu ' + move + '. ' + result);
+            } else if (playerChoice === 'scissors') {
+                if (move === 'rock') {
+                    result = 'Perdeu';
+                } else if (move === 'paper') {
+                    result = 'Ganhou';
+                } else if (move === 'scissors') {
+                    result = 'Empate';
+                }
+                alert('Voce escolheu ' + playerChoice + ', o computador escolheu ' + move + '. ' + result);
+            }
+        }
+    </script>
+</body>
+</html>
